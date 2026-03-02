@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Banco Laurencio y Asociados</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background-color:#f2f6fa;
+}
+
+header{
+    background:#0a1f44;
+    color:white;
+    padding:20px;
+    text-align:center;
+}
+
+nav{
+    background:#123a75;
+    padding:12px;
+    text-align:center;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:18px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#ffd700;
+}
+
+.section{
+    padding:40px;
+    text-align:center;
+}
+
+.card{
+    background:white;
+    display:inline-block;
+    width:260px;
+    margin:20px;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0px 5px 15px rgba(0,0,0,0.1);
+}
+
+button{
+    background:#123a75;
+    color:white;
+    border:none;
+    padding:8px 15px;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#0a1f44;
+}
+
+form{
+    margin-top:20px;
+}
+
+input{
+    padding:8px;
+    width:220px;
+    margin:5px;
+}
+
+footer{
+    background:#0a1f44;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+</style>
+
+<script>
+function mostrarFormulario(id){
+    document.getElementById(id).style.display="block";
+}
+
+function confirmar(mensaje){
+    alert(mensaje);
+}
+</script>
+
+</head>
+
+<body>
+
+<header>
+<h1>Banco Laurencio y Asociados</h1>
+<p>Comprometidos con tu estabilidad financiera</p>
+</header>
+
+<nav>
+<a href="#cuentas">Cuentas</a>
+<a href="#prestamos">Préstamos</a>
+<a href="#tarjetas">Tarjetas</a>
+<a href="#inversiones">Inversiones</a>
+<a href="#contacto">Contacto</a>
+</nav>
+
+<!-- CUENTAS -->
+<div class="section" id="cuentas">
+<h2>Cuentas</h2>
+
+<div class="card">
+<h3>Cuenta de Ahorros</h3>
+<p>Genera intereses mientras proteges tu dinero.</p>
+<button onclick="mostrarFormulario('formAhorro')">Abrir Cuenta</button>
+
+<form id="formAhorro" style="display:none;">
+<input type="text" placeholder="Nombre completo"><br>
+<input type="text" placeholder="Cédula"><br>
+<input type="email" placeholder="Correo"><br>
+<button type="button" onclick="confirmar('Cuenta de Ahorro creada exitosamente')">Enviar</button>
+</form>
+</div>
+</div>
+
+<!-- PRESTAMOS -->
+<div class="section" id="prestamos">
+<h2>Préstamos</h2>
+
+<div class="card">
+<h3>Préstamo Personal</h3>
+<p>Solicita financiamiento rápido.</p>
+<button onclick="mostrarFormulario('formPrestamo')">Solicitar</button>
+
+<form id="formPrestamo" style="display:none;">
+<input type="text" placeholder="Nombre"><br>
+<input type="number" placeholder="Monto solicitado"><br>
+<button type="button" onclick="confirmar('Solicitud de préstamo enviada')">Enviar</button>
+</form>
+</div>
+</div>
+
+<!-- TARJETAS -->
+<div class="section" id="tarjetas">
+<h2>Tarjetas</h2>
+
+<div class="card">
+<h3>Tarjeta Clásica</h3>
+<p>Compras seguras con beneficios.</p>
+<button onclick="mostrarFormulario('formTarjeta')">Solicitar</button>
+
+<form id="formTarjeta" style="display:none;">
+<input type="text" placeholder="Nombre"><br>
+<input type="text" placeholder="Ingreso mensual"><br>
+<button type="button" onclick="confirmar('Solicitud de tarjeta enviada')">Enviar</button>
+</form>
+</div>
+</div>
+
+<!-- INVERSIONES -->
+<div class="section" id="inversiones">
+<h2>Inversiones</h2>
+
+<div class="card">
+<h3>Certificado Financiero</h3>
+<p>Invierte con seguridad.</p>
+<button onclick="mostrarFormulario('formInversion')">Invertir</button>
+
+<form id="formInversion" style="display:none;">
+<input type="text" placeholder="Nombre"><br>
+<input type="number" placeholder="Monto a invertir"><br>
+<button type="button" onclick="confirmar('Solicitud de inversión enviada')">Enviar</button>
+</form>
+</div>
+</div>
+
+<!-- CONTACTO -->
+<div class="section" id="contacto">
+<h2>Contacto</h2>
+<p>Teléfono: (809) 267-1950</p>
+
+<div class="card">
+<h3>Enviar Mensaje</h3>
+<form>
+<input type="text" placeholder="Tu nombre"><br>
+<input type="email" placeholder="Tu correo"><br>
+<input type="text" placeholder="Mensaje"><br>
+<button type="button" onclick="confirmar('Mensaje enviado correctamente')">Enviar</button>
+</form>
+</div>
+</div>
+
+<footer>
+© 2026 Banco Laurencio y Asociados
+</footer>
+
+</body>
+</html>
